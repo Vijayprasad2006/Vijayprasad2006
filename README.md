@@ -15,6 +15,12 @@
 </div>
 
 <div align="center">
+
+**[⚡ About](#-about-me)** • **[🛠️ Tech](#️-tech-arsenal)** • **[🚀 Projects](#-featured-projects)** • **[📺 Videos](#-latest-from-coffee-bites)** • **[🌐 Connect](#-lets-connect)**
+
+</div>
+
+<div align="center">
   <img src="./terminal.svg" width="100%" alt="Terminal: Vijay Prasad Tengli, Mysore. Backend, Cloud, AI. 300+ DSA solved, 1,000+ peers mentored, 2nd place IEEE Blind Coding 2024. Open to software engineering and backend roles." />
 </div>
 
@@ -40,9 +46,7 @@ public class Vijay implements Developer, Creator, Leader {
 
 <div align="center">
 
-| 🧩 300+ | 🎓 1,000+ | 🎯 98%+ | 🚀 60% |
-|:---:|:---:|:---:|:---:|
-| DSA problems solved | Peers mentored | Face recognition accuracy | API latency cut |
+<img src="./highlights.svg" width="100%" alt="300+ DSA problems solved, 1,000+ peers mentored, 98%+ face recognition accuracy, 60% API latency cut" />
 
 </div>
 
@@ -121,6 +125,12 @@ flowchart LR
     S --> P[Stripe / Razorpay]
     S --> F[(S3)]
 ```
+
+## 📺 Latest from Coffee Bites
+
+<!-- BLOG-POST-LIST:START -->
+- [Watch my tutorials on YouTube](https://www.youtube.com/@coffeebiteswithvijay)
+<!-- BLOG-POST-LIST:END -->
 
 ## 🏆 Trophy shelf
 
