@@ -1,4 +1,3 @@
-# N4si
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,50:bd93f9,100:8be9fd&height=230&section=header&text=Vijay%20Prasad%20Tengli&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%E2%80%A2%20Cloud%20%E2%80%A2%20AI&descAlignY=60&descSize=20" width="100%" alt="Vijay Prasad Tengli" />
@@ -13,6 +12,10 @@
 <a href="https://www.linkedin.com/in/justvijaythings/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://www.youtube.com/@coffeebiteswithvijay"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
+</div>
+
+<div align="center">
+  <img src="./terminal.svg" width="100%" alt="Terminal: Vijay Prasad Tengli, Mysore. Backend, Cloud, AI. 300+ DSA solved, 1,000+ peers mentored, 2nd place IEEE Blind Coding 2024. Open to software engineering and backend roles." />
 </div>
 
 ## ⚡ About me
@@ -102,6 +105,23 @@ Face recognition attendance with an admin portal, CSV logs and notifications.
 </tr>
 </table>
 
+## 🧠 How I build
+
+My e-commerce platform's building blocks, at a glance:
+
+```mermaid
+flowchart LR
+    U([👤 User]) --> R[React UI]
+    R --> G[API Gateway]
+    G --> S[Spring Boot services on ECS]
+    C[Cognito auth] -.-> G
+    S --> K[(Redis cache)]
+    S --> Q{{SNS / SQS}}
+    Q --> L[Lambda]
+    S --> P[Stripe / Razorpay]
+    S --> F[(S3)]
+```
+
 ## 🏆 Trophy shelf
 
 - 🥈 **2nd place globally**, IEEE Blind Coding Challenge (2024)
@@ -131,6 +151,16 @@ Face recognition attendance with an admin portal, CSV logs and notifications.
   <img src="https://streak-stats.demolab.com?user=Vijayprasad2006&theme=dracula&hide_border=true" alt="streak" />
   <br/>
   <img src="https://leetcard.jacoblin.cool/Vijayprasadtengli?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode stats" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vijayprasad2006&theme=dracula&area=true&hide_border=true" width="100%" alt="activity graph" />
+</div>
+
+## 🏙️ My code city in 3D
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 </div>
 
 ## 🌐 Let's connect
